@@ -6,11 +6,13 @@
 
 ## Download
 
-Get one zip from [**Releases**](../../releases/latest), extract it all, then read `README.txt` inside.
+Get one `.7z` from [**Releases**](../../releases/latest), extract it all, then read `README.txt` inside.
 
-| Zip | What you get |
+Windows 11 opens `.7z` files itself; on Windows 10 use [7-Zip](https://www.7-zip.org). `macOS Cursor Pack.7z` holds all three.
+
+| Download | What you get |
 | --- | --- |
-| **FULL** | All 27 cursors + motion blur, one-click `Setup.exe` |
+| **FULL, RECOMMENDED** | All 27 cursors + motion blur, one-click `Setup.exe` |
 | **NO MOTION BLUR** | All 27 cursors, one-click `Setup.exe` |
 | **NO MOTION BLUR, NO EXE** | 17 standard cursors via `install.inf`; the other 10 by hand in Windhawk |
 
